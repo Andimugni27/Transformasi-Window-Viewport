@@ -2,7 +2,7 @@
 
 Proyek ini dikembangkan sebagai bagian dari tugas mata kuliah **Grafika Komputer**.
 
-### 👥 Anggota Kelompok 01
+### 👥 Anggota Kelompok 07
 1237050108	ARIEL AZIZ BHADRIKA
 1247050006	RAIHAN KHOIRUL AZIZ
 1247050082	NAUFAL DZAKI
