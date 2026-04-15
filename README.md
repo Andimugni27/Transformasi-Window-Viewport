@@ -29,3 +29,6 @@ python main.py
 
 ---
 *Dibuat otomatis menggunakan README Generator Informatika.*
+
+<img width="957" height="560" alt="image" src="https://github.com/user-attachments/assets/c85ce9bb-0251-4c99-994b-ff40eff8026a" />
+
